@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="James Corkery Electric JC lightning monogram"><defs><linearGradient id="cobalt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#082d91"/></linearGradient></defs><path d="M116 34H77C48 34 29 53 29 81s19 47 48 47h39" fill="none" stroke="url(#cobalt)" stroke-width="19" stroke-linecap="round"/><path d="M101 10 57 83h31l-15 68 52-87H93z" fill="#ffe500" stroke="#071b59" stroke-width="5" stroke-linejoin="round"/><path d="M119 34h22M119 128h22" stroke="#0b3ab2" stroke-width="8" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="James Corkery Electric monogram">
+<rect x="2" y="2" width="60" height="60" rx="15" fill="#08265f"/>
+<path d="M24 17v22c0 7-3 10-9 10" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+<path d="M48 21c-3-3-7-5-12-5-10 0-16 7-16 16s6 16 16 16c5 0 9-2 12-5" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+<path d="M36 25 29 36h7l-3 10 12-16h-8l3-5z" fill="#ffd400"/>
+<path d="M9 9h9M46 55h9" stroke="#ffd400" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
