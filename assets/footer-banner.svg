@@ -9,7 +9,8 @@
 <rect width="1536" height="448" fill="url(#bg)"/>
 <ellipse cx="340" cy="215" rx="430" ry="270" fill="url(#glow)"/>
 <image href="jce-logo-footer.svg" x="22" y="12" width="675" height="340" preserveAspectRatio="xMidYMid meet"/>
-<text x="365" y="337" text-anchor="middle" fill="#061a3b" font-family="Arial,sans-serif" font-size="27" font-style="italic" font-weight="900" letter-spacing="1.3">ELECTRICAL CONTRACTING</text>
+<rect x="82" y="322" width="555" height="44" rx="2" fill="url(#gold)"/>
+<text x="359" y="353" text-anchor="middle" fill="#061a3b" font-family="Arial,sans-serif" font-size="27" font-style="italic" font-weight="900" letter-spacing="1.3">ELECTRICAL CONTRACTING</text>
 <image href="boston-skyline.svg" x="770" y="18" width="730" height="166" preserveAspectRatio="xMidYMid meet"/>
 <path d="M770 190H1500" stroke="#00bfff" stroke-width="2" opacity=".8"/>
 <path d="M770 194H1500" stroke="#0875dc" stroke-width="8" opacity=".12"/>
