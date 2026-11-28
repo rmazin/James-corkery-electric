@@ -144,3 +144,30 @@ body.modal-open{overflow:hidden}
 @media(prefers-reduced-motion:reduce){
  .nav-contact,.contact-modal__panel,.contact-modal__backdrop,.contact-form__submit{transition:none;animation:none}
 }
+
+
+/* Final navigation/contact CTA polish: consistent controls at every breakpoint. */
+.site-header .nav .nav-contact{
+  appearance:none;-webkit-appearance:none;display:inline-flex;align-items:center;justify-content:center;
+  align-self:center;min-height:44px;margin:0;padding:13px 19px;
+  border:1px solid var(--gold);border-radius:3px;background:var(--gold);color:#142033;
+  font:900 11px var(--body);letter-spacing:.035em;text-transform:uppercase;
+  line-height:1.2;white-space:nowrap;cursor:pointer;box-shadow:0 6px 18px #e7a80025
+}
+.site-header .nav .nav-contact:hover{background:#ffda63;color:#142033;transform:translateY(-2px)}
+.hero-actions .hero-contact-cta{
+  min-height:49px;padding:15px 21px;border:1px solid rgba(255,255,255,.78);
+  border-radius:2px;background:rgba(7,24,45,.58);color:#fff;
+  box-shadow:0 8px 22px rgba(0,0,0,.16)
+}
+.hero-actions .hero-contact-cta:hover{background:#fff;color:var(--navy);border-color:#fff}
+@media(max-width:760px){
+ .site-header .nav .nav-contact{
+   align-self:stretch;width:100%;min-height:48px;margin:12px 0 0;padding:14px 16px;
+   border-radius:3px;background:var(--gold);color:#142033;text-align:center
+ }
+ .site-header .nav .nav-contact:hover{background:#ffda63;color:#142033}
+ .hero-actions{align-items:stretch;gap:10px}
+ .hero-actions .button{min-height:48px}
+ .hero-actions .hero-contact-cta{width:100%;justify-content:center}
+}
