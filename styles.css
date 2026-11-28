@@ -174,3 +174,8 @@ footer .footer-mark .brand-logo{width:min(100%,340px);max-height:76px;background
 @media(max-width:1100px){.site-header{gap:14px;padding:0 24px}.wordmark .brand-logo{width:clamp(190px,24vw,270px);max-height:58px}.nav-links{gap:14px;font-size:11px}}
 @media(max-width:820px){.site-header{justify-content:space-between}.wordmark{max-width:calc(100% - 60px)}.wordmark .brand-logo{width:clamp(185px,56vw,280px);max-height:54px}.menu-toggle{margin-left:auto}.nav-links{margin-left:0;text-align:left}}
 @media(max-width:480px){.site-header{padding:0 13px}.wordmark .brand-logo{width:min(58vw,235px);max-height:48px}}
+
+/* Selected brand artwork + Boston skyline footer */
+footer{position:relative;background-color:#071229;background-image:linear-gradient(90deg,rgba(7,18,41,.98) 0%,rgba(7,18,41,.9) 50%,rgba(7,18,41,.68) 100%),url('assets/boston-skyline.svg');background-repeat:no-repeat;background-position:center bottom,right bottom;background-size:100% 100%,min(76vw,920px) auto}
+.footer-mark .brand-mark{background:#fff;padding:7px 10px;border-radius:8px;box-sizing:border-box;max-height:76px;object-fit:contain}
+@media(max-width:760px){footer{background-size:100% 100%,100% auto;background-position:center,bottom right}.footer-mark .brand-mark{max-width:100%;max-height:68px}}

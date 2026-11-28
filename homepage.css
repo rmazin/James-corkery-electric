@@ -28,3 +28,8 @@ footer .footer-brand .brand-logo{display:block;width:min(100%,390px);height:auto
 @media(max-width:1120px){.modern-header{gap:14px}.modern-header .brand{max-width:31vw}.modern-header .brand-logo{width:clamp(190px,25vw,280px);max-height:64px}.modern-header .nav-items{gap:9px}.modern-header .nav-items>a:not(.nav-quote){font-size:10px}}
 @media(max-width:820px){.modern-header{justify-content:space-between}.modern-header>.brand{max-width:calc(100% - 90px)}.modern-header .brand-logo{width:clamp(190px,58vw,300px);max-height:58px}.modern-header .mobile-nav-toggle{margin-left:auto}.modern-header .nav-items{margin-left:0;text-align:left}}
 @media(max-width:480px){.modern-header .brand-logo{width:min(58vw,245px);max-height:50px}.modern-header{gap:8px}}
+
+/* Selected brand artwork + Boston skyline footer */
+footer{position:relative;background-color:#061642;background-image:linear-gradient(90deg,rgba(6,22,66,.98) 0%,rgba(6,22,66,.92) 48%,rgba(6,22,66,.72) 100%),url('assets/boston-skyline.svg');background-repeat:no-repeat;background-position:center bottom,right bottom;background-size:100% 100%,min(76vw,920px) auto}
+.footer-brand .brand-logo{background:#fff;padding:7px 10px;border-radius:8px;box-sizing:border-box;max-height:90px;object-fit:contain}
+@media(max-width:700px){footer{background-size:100% 100%,100% auto;background-position:center,bottom right}.footer-brand .brand-logo{max-width:100%;max-height:76px}}
