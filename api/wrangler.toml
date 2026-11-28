@@ -1,0 +1,16 @@
+name = "james-corkery-electric-api"
+main = "src/index.js"
+compatibility_date = "2026-11-27"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "jce-leads"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+[[r2_buckets]]
+binding = "UPLOADS"
+bucket_name = "jce-lead-photos"
+
+[vars]
+ALLOWED_ORIGIN = "https://rmazin.github.io"
