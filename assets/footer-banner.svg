@@ -1,24 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 448" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1536 449" role="img" aria-labelledby="title desc">
 <title id="title">James Corkery Electric</title>
-<desc id="desc">Selected JC lightning and circuit logo with the Boston skyline, Electrical Contracting banner, and commercial, residential, and industrial services.</desc>
+<desc id="desc">The JC lightning and circuit symbol, James Corkery wordmark, Boston skyline, Electrical Contracting banner, and Commercial, Residential, and Industrial services.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#031326"/><stop offset="1" stop-color="#061b35"/></linearGradient>
- <radialGradient id="glow"><stop stop-color="#075bb0" stop-opacity=".28"/><stop offset="1" stop-color="#031326" stop-opacity="0"/></radialGradient>
- <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ffd900"/><stop offset="1" stop-color="#ffbf00"/></linearGradient>
+  <linearGradient id="base" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#0b2d52"/>
+    <stop offset=".72" stop-color="#031a31"/>
+    <stop offset="1" stop-color="#001326"/>
+  </linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#ffbd00"/>
+    <stop offset=".18" stop-color="#ffe000"/>
+    <stop offset="1" stop-color="#ffd000"/>
+  </linearGradient>
+  <linearGradient id="fadeLogo" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="white"/>
+    <stop offset=".84" stop-color="white"/>
+    <stop offset="1" stop-color="black"/>
+  </linearGradient>
+  <mask id="logoMask" maskUnits="userSpaceOnUse" x="24" y="78" width="430" height="215">
+    <rect x="24" y="78" width="430" height="215" fill="url(#fadeLogo)"/>
+  </mask>
+  <filter id="logoGlow" x="-15%" y="-15%" width="130%" height="130%">
+    <feGaussianBlur stdDeviation="5" result="blur"/>
+    <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.0  0 0 0 0 0.38  0 0 0 0 0.85  0 0 0 .18 0" result="blueGlow"/>
+    <feMerge><feMergeNode in="blueGlow"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="whiteWordmark">
+    <feColorMatrix type="saturate" values="0"/>
+    <feComponentTransfer><feFuncR type="table" tableValues="1 1"/><feFuncG type="table" tableValues="1 1"/><feFuncB type="table" tableValues="1 1"/></feComponentTransfer>
+  </filter>
 </defs>
-<rect width="1536" height="448" fill="url(#bg)"/>
-<ellipse cx="340" cy="215" rx="430" ry="270" fill="url(#glow)"/>
-<image href="jce-logo-footer.svg" x="22" y="12" width="675" height="340" preserveAspectRatio="xMidYMid meet"/>
-<rect x="82" y="322" width="555" height="44" rx="2" fill="url(#gold)"/>
-<text x="359" y="353" text-anchor="middle" fill="#061a3b" font-family="Arial,sans-serif" font-size="27" font-style="italic" font-weight="900" letter-spacing="1.3">ELECTRICAL CONTRACTING</text>
-<image href="boston-skyline.svg" x="770" y="18" width="730" height="166" preserveAspectRatio="xMidYMid meet"/>
-<path d="M770 190H1500" stroke="#00bfff" stroke-width="2" opacity=".8"/>
-<path d="M770 194H1500" stroke="#0875dc" stroke-width="8" opacity=".12"/>
-<g fill="#edf4ff" font-family="Arial,sans-serif" font-size="31" font-style="italic" font-weight="700" letter-spacing="1.2">
- <text x="790" y="300">COMMERCIAL</text>
- <text x="1050" y="300">RESIDENTIAL</text>
- <text x="1320" y="300">INDUSTRIAL</text>
+<rect width="1536" height="449" fill="#001326"/>
+<rect x="0" y="0" width="515" height="449" fill="url(#base)"/>
+<!-- The selected logo's symbol is cropped from its own artwork. The mask fades only this symbol. -->
+<svg x="24" y="78" width="430" height="215" viewBox="145 0 755 375" preserveAspectRatio="xMidYMid meet" mask="url(#logoMask)" filter="url(#logoGlow)">
+  <image x="0" y="0" width="1029" height="519" href="jce-logo-selected.svg" xlink:href="jce-logo-selected.svg"/>
+</svg>
+<!-- The matching wordmark is cropped from the same approved logo asset, not typed or duplicated. -->
+<svg x="515" y="199" width="950" height="67" viewBox="0 380 1029 73" preserveAspectRatio="none">
+  <image x="0" y="0" width="1029" height="519" href="jce-logo-selected.svg" xlink:href="jce-logo-selected.svg" filter="brightness(0) invert(1)"/>
+</svg>
+<image x="770" y="18" width="730" height="166" href="boston-skyline.svg" xlink:href="boston-skyline.svg" preserveAspectRatio="xMidYMid meet"/>
+<path d="M770 190H1500" stroke="#00bfff" stroke-width="2" opacity=".72"/>
+<rect x="515" y="295" width="900" height="64" fill="url(#gold)"/>
+<path d="M1415 295h23l-34 64h-23zM1450 295h23l-34 64h-23zM1485 295h23l-34 64h-23z" fill="#ffd400"/>
+<text x="965" y="341" text-anchor="middle" fill="#061a35" font-family="Arial,sans-serif" font-size="43" font-style="italic" font-weight="900" letter-spacing="1.8">ELECTRICAL CONTRACTING</text>
+<g fill="#edf4ff" font-family="Arial,sans-serif" font-size="30" font-style="italic" font-weight="700" letter-spacing="1.4">
+  <text x="435" y="403">COMMERCIAL</text>
+  <text x="790" y="403">RESIDENTIAL</text>
+  <text x="1145" y="403">INDUSTRIAL</text>
 </g>
-<g stroke="#ffdc00" stroke-width="5"><path d="M1020 270V310M1290 270V310"/></g>
-<path d="M770 350H1500" stroke="#8ba4c4" stroke-opacity=".32"/>
+<g stroke="#ffdc00" stroke-width="5"><path d="M738 376V411M1094 376V411"/></g>
+<path d="M0 448H1536" stroke="#8ba4c4" stroke-opacity=".32"/>
 </svg>
