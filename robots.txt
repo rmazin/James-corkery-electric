@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rmazin.github.io/James-corkery-electric/sitemap.xml
