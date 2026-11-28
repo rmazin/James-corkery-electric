@@ -38,8 +38,8 @@ async function createLead(request, env, cors) {
   const ip = request.headers.get("CF-Connecting-IP") || "unknown";
   const form = await request.formData();
   const fields = Object.fromEntries(["service","location","details","timing","name","phone","email"].map(k => [k, String(form.get(k) || "").trim()]));
-  if (!fields.service || !fields.location || !fields.details || !fields.name || !fields.phone) {
-    return json({ error: "Please complete all required project and contact fields." }, 400, cors);
+  if (!fields.service || !fields.location || !fields.details || !fields.name || (!fields.phone && !fields.email)) {
+    return json({ error: "Please provide your name, message, project details, and at least one contact method (email or phone)." }, 400, cors);
   }
   if (fields.details.length > 30000 || fields.name.length > 160 || fields.phone.length > 50 || fields.email.length > 254) {
     return json({ error: "One or more fields exceed the allowed length." }, 400, cors);
@@ -67,25 +67,32 @@ async function createLead(request, env, cors) {
   ).bind(id, fields.service, fields.location, fields.details, fields.timing, fields.name, fields.phone, fields.email, JSON.stringify(photoKeys)).run();
   await env.DB.prepare("INSERT INTO lead_events (ip) VALUES (?)").bind(ip).run();
 
-  const emailNotice = sendEmail(env, id, fields, photoKeys.length);
-  const smsNotice = sendSms(env, id, fields);
-  await Promise.allSettled([emailNotice, smsNotice]);
-  return json({ ok: true, id, message: "Your project request has been received." }, 201, cors);
+  const [emailResult] = await Promise.allSettled([
+    sendEmail(env, id, fields, photoKeys.length),
+    sendSms(env, id, fields)
+  ]);
+  const emailSent = emailResult.status === "fulfilled" && emailResult.value === true;
+  return json({ ok: true, id, emailSent, message: emailSent ? "Your request has been received and emailed." : "Your request was saved, but the email notification was not delivered." }, 201, cors);
 }
 
 async function sendEmail(env, id, f, photoCount) {
-  if (!env.RESEND_API_KEY || !env.NOTIFY_EMAIL || !env.FROM_EMAIL) return;
+  if (!env.RESEND_API_KEY || !env.NOTIFY_EMAIL || !env.FROM_EMAIL) return false;
   const body = [
     "New James Corkery Electric website lead",
     `Lead: ${id}`, `Service: ${f.service}`, `Location: ${f.location}`,
     `Timing: ${f.timing}`, `Name: ${f.name}`, `Phone: ${f.phone}`,
     `Email: ${f.email || "Not provided"}`, `Photos uploaded: ${photoCount}`, "", f.details
   ].join("\n");
-  await fetch("https://api.resend.com/emails", {
+  const response = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, "Content-Type": "application/json" },
     body: JSON.stringify({ from: env.FROM_EMAIL, to: [env.NOTIFY_EMAIL], subject: `New electrical project lead: ${f.service}`, text: body })
   });
+  if (!response.ok) {
+    console.error("Resend email failed", response.status, await response.text());
+    return false;
+  }
+  return true;
 }
 async function sendSms(env, id, f) {
   if (!env.TWILIO_ACCOUNT_SID || !env.TWILIO_AUTH_TOKEN || !env.TWILIO_FROM || !env.NOTIFY_PHONE) return;
