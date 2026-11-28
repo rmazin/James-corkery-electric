@@ -5,7 +5,7 @@
  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00d8ff"/><stop offset="1" stop-color="#0875ef"/></linearGradient>
  <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff34d"/><stop offset="1" stop-color="#ffb900"/></linearGradient>
  <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-</defs>
+</defs><rect x="0" y="0" width="1600" height="390" rx="18" fill="#061b3a"/>
 <!-- transparent canvas; dark-background and light-background variants both remain legible -->
 <g fill="none" stroke="url(#blue)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
  <path d="M28 73 C86 20 207 14 293 50" opacity=".9"/>
@@ -34,5 +34,5 @@
 <path d="M785 279H1510" stroke="#ffd400" stroke-width="6"/>
 <path d="M785 290H1510V344H785Z" fill="#ffd400"/>
 <text x="815" y="329" fill="#08204d" font-family="Arial,Helvetica,sans-serif" font-size="39" font-weight="900" font-style="italic" letter-spacing="3">ELECTRICAL CONTRACTING</text>
-<text x="800" y="378" fill="#0a4b9c" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" letter-spacing="8">COMMERCIAL  /  RESIDENTIAL  /  INDUSTRIAL</text>
+<text x="800" y="378" fill="#e8f3ff" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" letter-spacing="8">COMMERCIAL  /  RESIDENTIAL  /  INDUSTRIAL</text>
 </svg>
