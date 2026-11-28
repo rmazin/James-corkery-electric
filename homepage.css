@@ -53,3 +53,11 @@ main#home>.hero{margin:0!important;top:0}
 .site-footer .copyright{grid-column:1/-1;justify-self:end;font:9px var(--display);letter-spacing:.12em;color:#aebdd0}
 .site-footer .footer-bottom{grid-column:1/-1}
 @media(max-width:760px){.site-footer{grid-template-columns:1fr;gap:16px}.site-footer .footer-branding{flex-direction:column;align-items:stretch;gap:14px}.site-footer .footer-logo-link{flex-basis:auto;width:min(100%,390px);min-width:0}.site-footer .footer-logo{max-height:112px}.site-footer .footer-skyline{flex:none;width:100%;max-height:100px;object-position:center}.site-footer .footer-contact{text-align:left}.site-footer .copyright{justify-self:start}}
+
+/* Final brand/footer correction: keep the approved mark clean and transparent. */
+.modern-header .brand-logo{background:transparent!important;padding:0!important;border:0!important;box-shadow:none!important;object-fit:contain;object-position:left center;}
+.site-footer .footer-branding,footer .footer-branding{display:flex;align-items:center;justify-content:space-between;gap:clamp(18px,4vw,48px);min-width:0;width:100%;}
+.site-footer .footer-logo,footer .footer-logo{display:block;width:clamp(220px,30vw,370px);height:auto;max-height:112px;object-fit:contain;object-position:left center;background:transparent!important;padding:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;}
+.site-footer .footer-logo-link,footer .footer-logo-link{display:flex;align-items:center;min-width:0;background:transparent!important;padding:0!important;border:0!important;}
+.site-footer .footer-skyline,footer .footer-skyline{display:block;width:min(48%,560px);height:auto;max-height:126px;object-fit:contain;object-position:right bottom;opacity:.95;}
+@media(max-width:700px){.site-footer .footer-branding,footer .footer-branding{flex-direction:column;align-items:flex-start;gap:14px}.site-footer .footer-logo,footer .footer-logo{width:min(100%,310px);max-height:88px}.site-footer .footer-skyline,footer .footer-skyline{width:100%;max-height:105px;object-position:left bottom}}
