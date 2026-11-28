@@ -163,3 +163,14 @@ footer{background:#061536;border-top:4px solid var(--yellow)}
  .nav-links .nav-cta{margin-top:12px;text-align:center}
 }
 @media(max-width:480px){.site-header{padding:0 13px}.wordmark{font-size:15px}.wordmark small{font-size:7px}.brand-mark{width:38px;height:38px;flex-basis:38px}}
+
+/* Official logo artwork and right-aligned responsive navigation */
+.wordmark{display:flex;align-items:center;gap:0;flex:0 0 auto;min-width:0}
+.wordmark .brand-logo{display:block;width:clamp(210px,24vw,330px);height:auto;max-height:68px;object-fit:contain;object-position:left center}
+.site-header{justify-content:flex-start;gap:24px}
+.nav-links{margin-left:auto;justify-content:flex-end;text-align:right;gap:clamp(14px,2vw,30px)}
+.menu-toggle{margin-left:auto;flex:0 0 42px}
+footer .footer-mark .brand-logo{width:min(100%,340px);max-height:76px;background:#fff}
+@media(max-width:1100px){.site-header{gap:14px;padding:0 24px}.wordmark .brand-logo{width:clamp(190px,24vw,270px);max-height:58px}.nav-links{gap:14px;font-size:11px}}
+@media(max-width:820px){.site-header{justify-content:space-between}.wordmark{max-width:calc(100% - 60px)}.wordmark .brand-logo{width:clamp(185px,56vw,280px);max-height:54px}.menu-toggle{margin-left:auto}.nav-links{margin-left:0;text-align:left}}
+@media(max-width:480px){.site-header{padding:0 13px}.wordmark .brand-logo{width:min(58vw,235px);max-height:48px}}
