@@ -17,8 +17,8 @@
     <stop offset=".84" stop-color="white"/>
     <stop offset="1" stop-color="black"/>
   </linearGradient>
-  <mask id="logoMask" maskUnits="userSpaceOnUse" x="20" y="65" width="455" height="235">
-    <rect x="20" y="65" width="455" height="235" fill="url(#fadeLogo)"/>
+  <mask id="logoMask" maskUnits="userSpaceOnUse" x="24" y="78" width="430" height="215">
+    <rect x="24" y="78" width="430" height="215" fill="url(#fadeLogo)"/>
   </mask>
   <filter id="logoGlow" x="-15%" y="-15%" width="130%" height="130%">
     <feGaussianBlur stdDeviation="5" result="blur"/>
