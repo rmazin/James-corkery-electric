@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 578" role="img" aria-labelledby="title desc">
+<title id="title">James Corkery Electric footer banner</title>
+<desc id="desc">James Corkery Electric branding, Boston skyline, commercial, residential and industrial services, and experience highlights.</desc>
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#031326"/><stop offset="1" stop-color="#061d3b"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#0877d8" stop-opacity=".32"/><stop offset="1" stop-color="#031326" stop-opacity="0"/></radialGradient>
+ <linearGradient id="gold" x2="1"><stop stop-color="#ffd800"/><stop offset="1" stop-color="#ffbd00"/></linearGradient>
+</defs>
+<rect width="1536" height="578" fill="url(#bg)"/>
+<ellipse cx="350" cy="185" rx="390" ry="220" fill="url(#halo)"/>
+<image href="jce-logo-footer.svg" x="28" y="18" width="690" height="348" preserveAspectRatio="xMidYMid meet"/>
+<image href="boston-skyline.svg" x="770" y="18" width="730" height="166" preserveAspectRatio="xMidYMid meet"/>
+<path d="M730 184H1536" stroke="#00baff" stroke-width="2" opacity=".85"/>
+<path d="M730 190H1536" stroke="#006cff" stroke-width="8" opacity=".16"/>
+<text x="770" y="275" fill="#edf4ff" font-family="Arial,sans-serif" font-size="34" font-style="italic" font-weight="700" letter-spacing="2">COMMERCIAL</text>
+<path d="M1015 239V285" stroke="#ffdc00" stroke-width="6"/>
+<text x="1045" y="275" fill="#edf4ff" font-family="Arial,sans-serif" font-size="34" font-style="italic" font-weight="700" letter-spacing="2">RESIDENTIAL</text>
+<path d="M1280 239V285" stroke="#ffdc00" stroke-width="6"/>
+<text x="1310" y="275" fill="#edf4ff" font-family="Arial,sans-serif" font-size="32" font-style="italic" font-weight="700" letter-spacing="1">INDUSTRIAL</text>
+<path d="M0 386H1536" stroke="#8ba4c4" stroke-opacity=".55"/>
+<path d="M0 575H1536" stroke="#8ba4c4" stroke-opacity=".55"/>
+<!-- credential and experience strip -->
+<g fill="none" stroke="#ffd400" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M82 492Q85 452 120 445Q155 452 158 492M72 495H168M94 464V478M145 464V478M120 445V467"/>
+ <circle cx="492" cy="468" r="31"/><path d="M480 468l9 10 18-23M473 502l-12 24 28-9 11 18 8-33M511 502l8 24-27-9-11 18"/>
+ <path d="M821 446l28 28m-17-39 27 27m-50 17-24 24m46-7 24-24M778 493l-12 12m85-87-12 12"/>
+ <path d="M1218 445c-25 0-43 19-43 43 0 31 43 73 43 73s43-42 43-73c0-24-18-43-43-43z"/><circle cx="1218" cy="488" r="13"/>
+</g>
+<g fill="#f4f7ff" font-family="Arial,sans-serif" font-size="29" font-weight="700">
+ <text x="190" y="474">ELECTRICAL TRADE</text><text x="190" y="510">EXPERIENCE</text>
+ <text x="550" y="474">30+ YEARS</text><text x="550" y="510">EXPERIENCE</text>
+ <text x="885" y="474">FULL-SERVICE</text><text x="885" y="510">ELECTRICAL</text>
+ <text x="1280" y="474">GREATER BOSTON</text><text x="1280" y="510">SERVICE AREA</text>
+</g>
+<g stroke="#009dff" stroke-width="3"><path d="M400 420V540M755 420V540M1135 420V540"/></g>
+</svg>
