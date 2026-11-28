@@ -86,3 +86,48 @@ footer{background:#061536;border-top:4px solid var(--yellow)}
 .gallery-grid img{object-fit:cover;object-position:center 28%}
 .gallery-grid figure:first-child img{object-position:center 25%}
 @media(prefers-reduced-motion:reduce){.hero-image,.gallery-grid img{transition:none!important}}
+
+/* Local SEO service hub and conversion hierarchy */
+.seo-service-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:38px}
+.seo-service-grid a{display:flex;flex-direction:column;min-height:250px;padding:30px;background:#fff;border:1px solid #dce4f1;box-shadow:0 18px 45px #071b450b;text-decoration:none;transition:transform .2s,border-color .2s,box-shadow .2s}
+.seo-service-grid a:hover{transform:translateY(-5px);border-color:var(--blue);box-shadow:0 24px 55px #071b4517}
+.seo-service-grid span,.seo-service-grid b{font:9px var(--mono);letter-spacing:.1em;color:var(--blue)}
+.seo-service-grid h3{font:600 28px/1.08 var(--display);letter-spacing:-.05em;margin:26px 0 10px;color:var(--ink)}
+.seo-service-grid p{font-size:13px;line-height:1.8;color:var(--muted);max-width:440px}
+.seo-service-grid b{margin-top:auto;padding-top:18px}
+@media(max-width:760px){.seo-service-grid{grid-template-columns:1fr}.seo-service-grid a{min-height:220px}}
+
+/* Search landing page layout: readable, accessible, and consistent with the main brand. */
+.seo-page-hero{background:linear-gradient(115deg,#071b45 10%,#0b2d70 100%);color:#fff;padding:105px 9vw 95px;position:relative;overflow:hidden}
+.seo-page-hero:after{content:"";position:absolute;width:480px;height:480px;border:1px solid #ffffff18;border-radius:50%;right:-100px;top:-190px;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff05;pointer-events:none}
+.seo-page-inner{position:relative;z-index:1;max-width:900px}
+.seo-page-inner h1{font:700 clamp(46px,6vw,76px)/.99 var(--display);letter-spacing:-.065em;max-width:880px;margin:32px 0 24px}
+.seo-page-inner h1 em{color:var(--yellow);font-style:normal}
+.seo-page-lede{font-size:16px;line-height:1.9;color:#d5deef;max-width:720px}
+.seo-page-content{background:#f4f7fc}
+.seo-page-main{max-width:790px}
+.seo-page-content .seo-page-main h2{font:600 clamp(27px,3vw,38px)/1.1 var(--display);letter-spacing:-.05em;margin:0 0 15px}
+.seo-copy-block{padding:0 0 34px;margin:0 0 34px;border-bottom:1px solid #d8e0ef}
+.seo-copy-block p,.seo-faq details p,.seo-final-cta p{font-size:15px;line-height:1.9;color:#53627d}
+.seo-page-content{display:block}
+.seo-page-inner .eyebrow{color:#d4deef}
+.seo-page-inner .eyebrow span{color:var(--yellow)}
+.seo-page-inner .text-link{color:#fff}
+.seo-page-content.section-pad{padding-top:80px;padding-bottom:90px}
+.seo-page-content .seo-page-main{max-width:100%}
+.seo-page-content .seo-faq{margin:55px 0}
+.seo-faq h2{margin-bottom:20px!important}
+.seo-faq details{border-top:1px solid #d8e0ef;padding:18px 0}
+.seo-faq details:last-child{border-bottom:1px solid #d8e0ef}
+.seo-faq summary{font:600 16px var(--display);cursor:pointer;color:var(--ink)}
+.seo-faq details p{margin:12px 0 0}
+.seo-final-cta{padding:34px;background:#071b45;color:white}
+.seo-final-cta h2{color:white}
+.seo-final-cta p{color:#c8d3e6}
+.seo-sidebar{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px}
+.seo-side-card{background:#fff;border:1px solid #d8e0ef;padding:24px;display:flex;flex-direction:column;gap:12px}
+.seo-side-card>span{font:9px var(--mono);letter-spacing:.12em;color:var(--blue)}
+.seo-side-card strong{font:700 34px var(--display);color:var(--ink)}
+.seo-side-card p{font-size:12px;line-height:1.8;color:var(--muted)}
+.seo-side-card a{font:10px var(--mono);color:var(--blue);text-decoration:none;padding-top:8px}
+@media(max-width:760px){.seo-page-hero{padding:75px 7vw}.seo-page-inner h1{font-size:clamp(42px,11vw,62px)}.seo-sidebar{grid-template-columns:1fr}.seo-page-content.section-pad{padding-top:60px;padding-bottom:70px}}
