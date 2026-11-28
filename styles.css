@@ -76,3 +76,13 @@ footer{background:#061536;border-top:4px solid var(--yellow)}
 /* Final natural complexion retouch portrait set */
 .hero-image.jimmy-hero{background-image:linear-gradient(180deg,#07152b00 38%,#08152eaa),url('https://d2ol7oe51mr4n9.cloudfront.net/user_3LRcysAEneUqhu9tUo3tyDXj9UR/a68ea7a7-e89e-44c9-9c8a-623e0873045b.png');background-position:center 23%;background-size:cover}
 .gallery-grid img{object-position:center 25%}
+
+/* Clean brand system: remove the full-page electric trace and tighten logo usage. */
+.current-trail,.current-track,.current-live,.current-spark{display:none!important}
+.wordmark{gap:12px}.brand-mark{width:48px;height:48px;filter:drop-shadow(0 5px 10px #071b4520)}
+.footer-mark .brand-mark{width:44px;height:44px}
+.hero-image.jimmy-hero{background-image:linear-gradient(180deg,#07152b00 38%,#08152e9c),url('https://d2ol7oe51mr4n9.cloudfront.net/user_3LRcysAEneUqhu9tUo3tyDXj9UR/a68ea7a7-e89e-44c9-9c8a-623e0873045b.png');background-position:center 24%;background-size:cover;filter:saturate(.96)}
+.cap-image{background-position:center 28%;background-size:cover}
+.gallery-grid img{object-fit:cover;object-position:center 28%}
+.gallery-grid figure:first-child img{object-position:center 25%}
+@media(prefers-reduced-motion:reduce){.hero-image,.gallery-grid img{transition:none!important}}
