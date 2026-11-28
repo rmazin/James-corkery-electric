@@ -12,11 +12,11 @@
 <image href="boston-skyline.svg" x="770" y="18" width="730" height="166" preserveAspectRatio="xMidYMid meet"/>
 <path d="M730 184H1536" stroke="#00baff" stroke-width="2" opacity=".85"/>
 <path d="M730 190H1536" stroke="#006cff" stroke-width="8" opacity=".16"/>
-<text x="770" y="275" fill="#edf4ff" font-family="Arial,sans-serif" font-size="42" font-style="italic" font-weight="700" letter-spacing="2">COMMERCIAL</text>
-<path d="M1034 239V285" stroke="#ffdc00" stroke-width="6"/>
-<text x="1070" y="275" fill="#edf4ff" font-family="Arial,sans-serif" font-size="42" font-style="italic" font-weight="700" letter-spacing="2">RESIDENTIAL</text>
-<path d="M1352 239V285" stroke="#ffdc00" stroke-width="6"/>
-<text x="1382" y="275" fill="#edf4ff" font-family="Arial,sans-serif" font-size="38" font-style="italic" font-weight="700" letter-spacing="1">INDUSTRIAL</text>
+<text x="770" y="275" fill="#edf4ff" font-family="Arial,sans-serif" font-size="34" font-style="italic" font-weight="700" letter-spacing="2">COMMERCIAL</text>
+<path d="M1015 239V285" stroke="#ffdc00" stroke-width="6"/>
+<text x="1045" y="275" fill="#edf4ff" font-family="Arial,sans-serif" font-size="34" font-style="italic" font-weight="700" letter-spacing="2">RESIDENTIAL</text>
+<path d="M1280 239V285" stroke="#ffdc00" stroke-width="6"/>
+<text x="1310" y="275" fill="#edf4ff" font-family="Arial,sans-serif" font-size="32" font-style="italic" font-weight="700" letter-spacing="1">INDUSTRIAL</text>
 <path d="M0 386H1536" stroke="#8ba4c4" stroke-opacity=".55"/>
 <path d="M0 575H1536" stroke="#8ba4c4" stroke-opacity=".55"/>
 <!-- credential and experience strip -->
