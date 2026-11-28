@@ -1,14 +1,19 @@
-# James Corkery Electric
-Responsive royal-blue and bright-yellow website starter for James Corkery Electric.
+# James Corkery Electric — Modern Website
 
-Includes a mobile-friendly home page, service content, SEO metadata, Electrician structured data, a multi-step quote-intake page, robots.txt and sitemap.xml.
+A responsive, experience-led website concept for James Corkery Electric.
 
-Contact: (857) 347-8038 · Jcorkeryelectric@gmail.com
+## Design direction
+- Dark navy / electric blue / bright yellow visual system
+- Mobile-first responsive navigation and layouts
+- Editorial hero, project-experience storytelling, service selector tabs and interactive project brief
+- Experience-led positioning: approximately 30 years in the electrical trade, long-time Local 103 background, major New England hotel/high-rise work and transit-related work associated with the MBTA
+- Contact information intentionally uses [PHONE NUMBER] and [EMAIL ADDRESS] placeholders
 
-## Important functionality note
-The quote page prepares an email in the visitor's mail application. It does not submit to a server, store leads, send SMS, perform AI conversations or upload attachments. Those features require a secured backend, storage, AI credentials and an SMS provider. Do not advertise those capabilities as operational until implemented and tested.
+## Accuracy notes
+Experience claims reflect details supplied by the business owner. The website does not claim a specific active master electrician license, license number, insurance status, emergency availability, guaranteed response times or project awards. Verify credentials and permission to reference specific projects before adding stronger claims or logos.
 
-The website avoids unverified license, insurance, 24/7 availability and guaranteed-response claims. Confirm license classification, insurance, exact service radius and project references before launch. Replace stock image URLs with approved job photos and add the approved owner portrait after confirming and optimizing it.
+## Current quote form state
+The multi-step project brief validates inputs and lets the visitor copy a structured project summary. It does **not** transmit or store customer data yet. Connect it to a secure backend before launch. Do not collect or upload sensitive information until privacy, retention, access controls and transport security are implemented.
 
-## GitHub Pages
-Repository Settings → Pages → Deploy from a branch → main → /(root). Expected site URL: https://rmazin.github.io/James-corkery-electric/ once Pages is enabled.
+## Deploy
+GitHub Pages can serve the static site from the repository root after enabling Pages in repository settings. External Google Fonts and Unsplash image URLs require network access. Replace stock photography with approved project photography and Jimmy's approved portrait before public launch.
