@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 390" role="img" aria-labelledby="title desc">
+<title id="title">James Corkery Electric</title><desc id="desc">JC circuit monogram with yellow lightning bolt and Boston skyline featuring the Zakim Bridge, beside James Corkery Electrical Contracting.</desc>
+<defs>
+ <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".48" stop-color="#b9d4ef"/><stop offset="1" stop-color="#f8fbff"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00d8ff"/><stop offset="1" stop-color="#0875ef"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff34d"/><stop offset="1" stop-color="#ffb900"/></linearGradient>
+ <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<!-- transparent canvas; dark-background and light-background variants both remain legible -->
+<g fill="none" stroke="url(#blue)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M28 73 C86 20 207 14 293 50" opacity=".9"/>
+ <path d="M28 315 C92 370 210 370 286 338" opacity=".9"/>
+ <path d="M570 84 H680 l28 -28 h78 M596 128 H742 l26 -26 h52 M574 172 H658 l28 -28 h102" filter="url(#glow)"/>
+</g>
+<g fill="url(#silver)" stroke="#0b3e87" stroke-width="7" stroke-linejoin="round">
+ <path d="M205 70 H115 L66 244 Q54 287 98 287 H216 Q260 287 275 246 L299 183 H213 L197 229 H145 L181 112 H233 Z"/>
+ <path d="M330 70 H498 Q541 70 529 112 L509 177 H422 L435 129 H371 L345 229 H431 L414 287 H301 Q261 287 274 244 L314 112 Q326 70 370 70 Z"/>
+</g>
+<path d="M365 18 278 166 354 150 290 356 445 163 363 180Z" fill="url(#gold)" stroke="#142b58" stroke-width="7" stroke-linejoin="round" filter="url(#glow)"/>
+<!-- Boston skyline and Zakim Bridge -->
+<g fill="#09244e" stroke="url(#blue)" stroke-width="4" stroke-linejoin="round">
+ <path d="M820 155V91h23V75h17v80h18V105h18V88h25v67h17V65h22V49h15v106h22V99h20V81h26v74h19V40h26V15h18v140h18V91h24V70h22v85h17V110h18v45h16V82h25v73h17V98h25v57h17V120h18v35h22v-40h21v40h15V91h19v64"/>
+ <path d="M790 157H1540" fill="none" stroke-width="5"/>
+</g>
+<g fill="none" stroke="#00cfff" stroke-width="5" stroke-linecap="round">
+ <path d="M1178 155 1318 22 1458 155M1318 22V155M1250 155 1318 22 1385 155M1282 155 1318 22 1354 155"/>
+ <path d="M1190 155 1318 40 1446 155"/>
+</g>
+<g fill="#00cfff">
+ <circle cx="840" cy="74" r="5"/><circle cx="911" cy="50" r="4"/><circle cx="1010" cy="85" r="4"/><circle cx="1122" cy="48" r="4"/><circle cx="1374" cy="69" r="4"/>
+</g>
+<path d="M790 184H1545" stroke="#00bfff" stroke-width="3" opacity=".8"/>
+<text x="785" y="260" fill="#f8fbff" font-family="Arial,Helvetica,sans-serif" font-size="91" font-weight="900" font-style="italic" letter-spacing="1">JAMES CORKERY</text>
+<path d="M785 279H1510" stroke="#ffd400" stroke-width="6"/>
+<path d="M785 290H1510V344H785Z" fill="#ffd400"/>
+<text x="815" y="329" fill="#08204d" font-family="Arial,Helvetica,sans-serif" font-size="39" font-weight="900" font-style="italic" letter-spacing="3">ELECTRICAL CONTRACTING</text>
+<text x="800" y="378" fill="#0a4b9c" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" letter-spacing="8">COMMERCIAL  /  RESIDENTIAL  /  INDUSTRIAL</text>
+</svg>
