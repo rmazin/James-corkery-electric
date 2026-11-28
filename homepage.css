@@ -41,3 +41,33 @@
 .button:hover,.nav-cta:hover{transform:translateY(-2px);box-shadow:0 12px 26px #07182d30}
 @media(max-width:760px){.energy-cursor{display:none}.hero{min-height:720px}.hero-photo-wrap{height:62%}.hero-content{padding-bottom:90px}.project-tiles{gap:8px}.project-tile{height:210px}}
 @media(prefers-reduced-motion:reduce){.energy-cursor{display:none}.hero-content{animation:none}.hero-photo,.card-image,.project-tile img,.button,.nav-cta{transition:none}}
+
+
+/* Contact navigation and responsive contact dialog */
+.nav-contact{border:1px solid #c8a43e;background:transparent;color:var(--navy);padding:13px 17px;border-radius:3px;font:900 11px var(--body);text-transform:uppercase;letter-spacing:.04em;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s}
+.nav-contact:hover{background:var(--navy);color:#fff}
+.hero-actions .button-outline{font:900 11px var(--body);cursor:pointer}
+.final-cta-buttons{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.final-cta-buttons .button-outline{border-color:var(--navy);color:var(--navy);background:transparent;cursor:pointer}
+body.modal-open{overflow:hidden}
+.contact-modal{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;padding:20px}
+.contact-modal.is-open{display:flex}
+.contact-modal__backdrop{position:absolute;inset:0;background:#061426d9;backdrop-filter:blur(5px);animation:contactFade .18s ease}
+.contact-modal__panel{position:relative;z-index:1;width:min(100%,650px);max-height:min(90vh,850px);overflow:auto;background:var(--cream2);padding:clamp(25px,5vw,48px);box-shadow:0 28px 90px #0007;border-top:5px solid var(--gold);animation:contactRise .22s ease}
+.contact-modal__close{position:absolute;right:18px;top:14px;width:40px;height:40px;border:1px solid #d8d0c5;background:transparent;color:var(--navy);font-size:28px;line-height:1;cursor:pointer}
+.contact-modal__panel h2{font:900 clamp(43px,7vw,65px)/.92 var(--display);text-transform:uppercase;margin:0 48px 12px 0;color:var(--navy)}
+.contact-modal__panel h2 em{font-style:normal;color:#d87520}
+.contact-modal__intro{color:#5e6a7b;font-size:13px;line-height:1.7;margin:0 0 24px;max-width:500px}
+.contact-modal label{display:flex;flex-direction:column;gap:7px;margin:0 0 15px;color:#203149;font:800 10px var(--body);letter-spacing:.07em;text-transform:uppercase}
+.contact-form__grid{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+.contact-modal input,.contact-modal textarea{width:100%;border:1px solid #d9d1c5;background:#fff;padding:13px 14px;border-radius:0;color:var(--ink);font:500 13px var(--body);letter-spacing:normal;text-transform:none;outline:none}
+.contact-modal input:focus,.contact-modal textarea:focus{border-color:#d58a1c;box-shadow:0 0 0 3px #ffc92835}
+.contact-modal textarea{resize:vertical;min-height:110px}
+.contact-form__submit{border:0;cursor:pointer;min-width:180px}
+.contact-form__submit:disabled{opacity:.65;cursor:wait}
+.contact-form__status{min-height:20px;margin:13px 0 0;font:700 12px/1.5 var(--body);color:#526174}
+.contact-form__status.is-success{color:#176b43}.contact-form__status.is-error{color:#a52d22}
+.contact-form__fine{font-size:10px;line-height:1.6;color:#788293;margin:14px 0 0}.contact-form__fine a{color:#a75b12;text-decoration:underline;font-weight:800}
+@keyframes contactFade{from{opacity:0}to{opacity:1}}@keyframes contactRise{from{opacity:0;transform:translateY(12px) scale(.99)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(max-width:760px){.nav-contact{margin-top:9px;padding:14px 16px;text-align:center;background:#fff8e8}.contact-modal{padding:10px;align-items:flex-end}.contact-modal__panel{width:100%;max-height:92dvh;padding:27px 20px 24px}.contact-modal__close{right:12px;top:12px}.contact-form__grid{grid-template-columns:1fr;gap:0}.contact-modal label{margin-bottom:12px}.contact-modal input,.contact-modal textarea{padding:12px}.final-cta-buttons{align-items:stretch;flex-direction:column}.final-cta-buttons .button{width:100%}}
+@media(prefers-reduced-motion:reduce){.contact-modal__backdrop,.contact-modal__panel{animation:none}}
