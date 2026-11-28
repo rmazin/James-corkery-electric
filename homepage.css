@@ -71,3 +71,76 @@ body.modal-open{overflow:hidden}
 @keyframes contactFade{from{opacity:0}to{opacity:1}}@keyframes contactRise{from{opacity:0;transform:translateY(12px) scale(.99)}to{opacity:1;transform:translateY(0) scale(1)}}
 @media(max-width:760px){.nav-contact{margin-top:9px;padding:14px 16px;text-align:center;background:#fff8e8}.contact-modal{padding:10px;align-items:flex-end}.contact-modal__panel{width:100%;max-height:92dvh;padding:27px 20px 24px}.contact-modal__close{right:12px;top:12px}.contact-form__grid{grid-template-columns:1fr;gap:0}.contact-modal label{margin-bottom:12px}.contact-modal input,.contact-modal textarea{padding:12px}.final-cta-buttons{align-items:stretch;flex-direction:column}.final-cta-buttons .button{width:100%}}
 @media(prefers-reduced-motion:reduce){.contact-modal__backdrop,.contact-modal__panel{animation:none}}
+
+
+/* Contact UI alignment: use the same JCE design language as the homepage. */
+.nav-contact{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:44px;padding:13px 19px;border:1px solid var(--gold);
+  border-radius:3px;background:var(--gold);color:#142033;
+  font:900 11px var(--body);letter-spacing:.035em;text-transform:uppercase;
+  white-space:nowrap;cursor:pointer;box-shadow:0 6px 18px #e7a80025;
+  transition:transform .2s,background .2s,box-shadow .2s;
+}
+.nav-contact:hover{transform:translateY(-2px);background:#ffda63;box-shadow:0 10px 24px #e7a80035}
+.nav-contact:focus-visible,.contact-modal button:focus-visible,.contact-modal a:focus-visible{
+  outline:3px solid var(--cyan);outline-offset:3px
+}
+.contact-modal{padding:24px}
+.contact-modal__backdrop{background:rgba(7,24,45,.88);backdrop-filter:blur(7px)}
+.contact-modal__panel{
+  width:min(100%,680px);max-height:min(90vh,860px);
+  padding:clamp(28px,4.5vw,48px);
+  background:var(--cream2);border:1px solid #e4ddd1;border-top:5px solid var(--gold);
+  box-shadow:0 30px 90px rgba(3,13,27,.48)
+}
+.contact-modal__panel:before{
+  content:"";position:absolute;left:0;right:0;top:0;height:1px;
+  background:linear-gradient(90deg,var(--gold),var(--orange),transparent)
+}
+.contact-modal__panel .eyebrow{font:800 10px var(--body);letter-spacing:.2em;color:#a75b12;margin:0 52px 17px 0}
+.contact-modal__panel h2{
+  font:900 clamp(44px,6vw,66px)/.9 var(--display);letter-spacing:-.02em;
+  text-transform:uppercase;color:var(--navy);margin:0 48px 14px 0
+}
+.contact-modal__panel h2 em{color:var(--orange)}
+.contact-modal__intro{font:400 13px/1.8 var(--body);color:#5e6a7b;margin:0 0 25px;max-width:520px}
+.contact-modal label{
+  gap:8px;margin:0 0 15px;color:#27364a;
+  font:800 10px var(--body);letter-spacing:.1em;text-transform:uppercase
+}
+.contact-modal input,.contact-modal textarea{
+  min-height:47px;padding:13px 14px;border:1px solid #d8d1c6;border-radius:2px;
+  background:#fff;color:var(--ink);font:500 13px var(--body);
+  box-shadow:inset 0 1px 2px rgba(7,24,45,.035);transition:border-color .18s,box-shadow .18s
+}
+.contact-modal input::placeholder,.contact-modal textarea::placeholder{color:#9aa3af}
+.contact-modal input:hover,.contact-modal textarea:hover{border-color:#b9ad9b}
+.contact-modal input:focus,.contact-modal textarea:focus{
+  border-color:var(--blue);box-shadow:0 0 0 3px rgba(18,103,168,.13);outline:0
+}
+.contact-modal textarea{min-height:118px;line-height:1.6}
+.contact-form__submit{
+  min-height:49px;padding:15px 22px;border:0;border-radius:2px;
+  background:var(--gold);color:#142033;box-shadow:0 8px 24px #f4a90038;
+  font:900 11px var(--body);letter-spacing:.04em;text-transform:uppercase
+}
+.contact-form__submit:hover{background:#ffda63;transform:translateY(-2px);box-shadow:0 12px 28px #f4a90045}
+.contact-form__status{font:700 12px/1.6 var(--body)}
+.contact-form__fine{font:400 10px/1.7 var(--body);color:#788293}
+.contact-form__fine a{color:#a75b12}
+@media(max-width:820px){
+ .nav-contact{width:100%;margin:12px 0 0;min-height:46px}
+}
+@media(max-width:760px){
+ .contact-modal{padding:10px;align-items:flex-end}
+ .contact-modal__panel{width:100%;max-height:92dvh;padding:28px 20px 24px}
+ .contact-modal__panel .eyebrow{margin-bottom:14px}
+ .contact-form__grid{grid-template-columns:1fr;gap:0}
+ .contact-modal label{margin-bottom:12px}
+ .contact-modal input,.contact-modal textarea{min-height:45px;padding:12px}
+ .contact-form__submit{width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+ .nav-contact,.contact-modal__panel,.contact-modal__backdrop,.contact-form__submit{transition:none;animation:none}
+}
