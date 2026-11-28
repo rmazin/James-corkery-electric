@@ -13,7 +13,7 @@ This repository hosts a static GitHub Pages site. The API runs separately on Clo
    - `RESEND_API_KEY`, `FROM_EMAIL`, `NOTIFY_EMAIL`
    - Optional SMS: `TWILIO_ACCOUNT_SID`, `TWILIO_AUTH_TOKEN`, `TWILIO_FROM`, `NOTIFY_PHONE`
 6. Set `ALLOWED_ORIGIN` to the exact deployed site origin.
-7. Deploy with `wrangler deploy`, then set the deployed Worker URL in the website's `JCE_API_BASE` constant.
+7. Deploy with `wrangler deploy`, then set `window.JCE_API_BASE = "https://YOUR-WORKER.workers.dev"` before the main page's form script (or add it to the site's deployment configuration).
 
 ## Endpoints
 
