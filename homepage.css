@@ -2,3 +2,16 @@
 .mobile-nav-toggle{display:none}
 .nav-items{display:flex;align-items:center;justify-content:space-between;gap:5px;flex:1}
 @media(max-width:700px){.main-nav{display:block;overflow:visible;min-height:0;padding:0 14px}.mobile-nav-toggle{width:100%;display:flex;align-items:center;justify-content:space-between;padding:13px 2px;background:transparent;border:0;color:#fff;font:800 13px var(--display);letter-spacing:.12em}.mobile-nav-toggle span{font-size:18px;color:var(--yellow)}.nav-items{display:none;flex-direction:column;align-items:stretch;gap:0;padding:0 0 10px}.nav-items.is-open{display:flex}.nav-items>a{padding:12px 8px!important;border-bottom:1px solid #ffffff25!important;font-size:15px!important}.nav-items .nav-quote{text-align:center;margin-top:8px;border:0!important}}
+
+/* Visual cleanup: keep electrical equipment imagery separate from Jimmy's real portrait. */
+.hero{background-image:url("https://d2ol7oe51mr4n9.cloudfront.net/user_3LRcysAEneUqhu9tUo3tyDXj9UR/c44bb63a-f377-4f7d-93f7-30f342d6f19b.png");background-size:200% 200%;background-position:0 0;background-repeat:no-repeat}
+.hero-photo{display:none!important}
+.service-image{background-image:url("https://d2ol7oe51mr4n9.cloudfront.net/user_3LRcysAEneUqhu9tUo3tyDXj9UR/c44bb63a-f377-4f7d-93f7-30f342d6f19b.png")!important;background-size:200% 200%!important;background-repeat:no-repeat!important}
+.service-image.commercial{background-position:0 0!important}
+.service-image.residential{background-position:100% 0!important}
+.service-image.pool{background-position:0 100%!important}
+.service-image.heating{background-position:100% 100%!important}
+.about-photo img{object-position:50% 28%;object-fit:cover}
+.top-quote,.nav-quote,.area-quote,.service-card b,.quote-button{color:#071b45!important}
+.top-quote:hover,.nav-quote:hover,.area-quote:hover,.service-card b:hover,.quote-button:hover{color:#071b45!important}
+@media(max-width:700px){.hero{background-size:200% 200%;background-position:0 0}.hero-shade{background:linear-gradient(0deg,#061b59 0%,#061b59 37%,#061b59d9 55%,#061b5940 100%)}}
