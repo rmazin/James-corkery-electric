@@ -5,7 +5,7 @@ compatibility_date = "2026-11-27"
 [[d1_databases]]
 binding = "DB"
 database_name = "jce-leads"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "fffc4782-9ff4-43c6-a977-0eff5d14f7e5"
 migrations_dir = "migrations"
 
 [[r2_buckets]]
