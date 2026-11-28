@@ -95,5 +95,28 @@ const menu=document.querySelector('.menu-toggle'),nav=document.querySelector('.n
 menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')==='true';menu.setAttribute('aria-expanded',String(!open));nav.classList.toggle('open',!open)});
 nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
 document.getElementById('year').textContent=new Date().getFullYear();
+(() => {
+  const svg=document.querySelector('.energy-cursor');
+  const wire=svg?.querySelector('.energy-cursor__wire');
+  const core=svg?.querySelector('.energy-cursor__core');
+  if(!svg||!wire||!core||!window.matchMedia('(pointer:fine)').matches||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const points=[];let lastSpark=0;
+  const draw=(x,y)=>{
+    points.push([x,y]);if(points.length>18)points.shift();
+    wire.setAttribute('d',points.map((p,i)=>(i?'L':'M')+' '+p[0]+' '+p[1]).join(' '));
+    core.setAttribute('cx',x);core.setAttribute('cy',y);
+    svg.classList.add('is-active');
+    if(performance.now()-lastSpark>85){
+      lastSpark=performance.now();
+      const spark=document.createElementNS('http://www.w3.org/2000/svg','circle');
+      spark.setAttribute('class','energy-cursor__spark');spark.setAttribute('cx',x);spark.setAttribute('cy',y);spark.setAttribute('r',String(1+Math.random()*2));
+      svg.appendChild(spark);spark.addEventListener('animationend',()=>spark.remove(),{once:true});
+    }
+  };
+  window.addEventListener('pointermove',e=>draw(e.clientX,e.clientY),{passive:true});
+  window.addEventListener('pointerleave',()=>{svg.classList.remove('is-active');points.length=0;wire.setAttribute('d','')});
+})();
 </script>
+
+<svg class="energy-cursor" aria-hidden="true"><path class="energy-cursor__wire" d=""/><circle class="energy-cursor__core" cx="0" cy="0" r="3"/></svg>
 </body></html>
