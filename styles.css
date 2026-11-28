@@ -62,5 +62,13 @@ footer{background:#061536;border-top:4px solid var(--yellow)}
 @media(max-width:480px){.brand-mark{width:39px;height:39px}}
 
 /* Jimmy's real portrait is the primary human image across the site. */
-.hero-image.jimmy-hero{background-image:linear-gradient(180deg,#07152b00 38%,#08152eaa),url('https://d2ol7oe51mr4n9.cloudfront.net/user_3LRcysAEneUqhu9tUo3tyDXj9UR/4694ff54-773c-49fe-807a-a5bbf4aaf34b.jpg');background-position:center 28%;background-size:cover;filter:saturate(.9)}
+.hero-image.jimmy-hero{background-image:linear-gradient(180deg,#07152b00 38%,#08152eaa),url('https://d2ol7oe51mr4n9.cloudfront.net/user_3LRcysAEneUqhu9tUo3tyDXj9UR/2d14e645-c36b-4ab6-bc76-50113d6e26c5.png');background-position:center 28%;background-size:cover;filter:saturate(.9)}
 .gallery-grid img{object-position:center 30%}
+
+/* Distinct editorial portraits based on Jimmy's supplied reference photos. */
+.hero-image.jimmy-hero{background-position:center 24%;background-size:cover}
+.cap-image{background-position:center 28%}
+.gallery-grid img{object-fit:cover;object-position:center 28%}
+
+/* Updated likeness reference: shorter light-brown hair, blue eyes, light stubble and natural face proportions. */
+.hero-image.jimmy-hero{background-image:linear-gradient(180deg,#07152b00 38%,#08152eaa),url('https://d2ol7oe51mr4n9.cloudfront.net/user_3LRcysAEneUqhu9tUo3tyDXj9UR/2d14e645-c36b-4ab6-bc76-50113d6e26c5.png');background-position:center 23%;background-size:cover}
