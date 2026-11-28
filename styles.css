@@ -56,3 +56,7 @@ footer{background:#061536;border-top:4px solid var(--yellow)}
 @media(max-width:760px){.current-trail{opacity:.55}.gallery-heading{display:block}.gallery-heading p{margin-top:22px}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:230px 190px 190px}.gallery-grid .gallery-main{grid-column:1/-1;grid-row:auto}.gallery-grid figure:last-child{grid-column:1/-1}}
 @media(max-width:480px){.gallery-grid{grid-template-columns:1fr;grid-template-rows:240px 190px 190px 190px}.gallery-grid .gallery-main,.gallery-grid figure:last-child{grid-column:auto}.current-trail{opacity:.35}}
 @media(prefers-reduced-motion:reduce){.current-trail{display:none}*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* Identity refresh: custom JC lightning mark */
+.wordmark{gap:13px}.brand-mark{display:block;width:46px;height:46px;object-fit:contain;flex:0 0 auto}.footer-mark .brand-mark{width:42px;height:42px}.wordmark>span:last-child{font:700 15px/1 var(--display);letter-spacing:.035em}.wordmark small{display:block;margin-top:6px;font:500 9px var(--mono);letter-spacing:.28em;color:var(--yellow)}
+@media(max-width:480px){.brand-mark{width:39px;height:39px}}
