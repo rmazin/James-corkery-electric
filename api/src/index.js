@@ -41,7 +41,7 @@ async function createLead(request, env, cors) {
   if (!fields.service || !fields.location || !fields.details || !fields.name || !fields.phone) {
     return json({ error: "Please complete all required project and contact fields." }, 400, cors);
   }
-  if (fields.details.length > 5000 || fields.name.length > 160 || fields.phone.length > 50 || fields.email.length > 254) {
+  if (fields.details.length > 30000 || fields.name.length > 160 || fields.phone.length > 50 || fields.email.length > 254) {
     return json({ error: "One or more fields exceed the allowed length." }, 400, cors);
   }
   const rate = await env.DB.prepare(
@@ -55,8 +55,8 @@ async function createLead(request, env, cors) {
   if (files.length > 5) return json({ error: "You can attach up to five photos." }, 400, cors);
   for (const file of files) {
     if (!file.size) continue;
-    if (file.size > 5 * 1024 * 1024 || !["image/jpeg","image/png","image/webp"].includes(file.type)) {
-      return json({ error: "Photos must be JPG, PNG, or WebP files under 5 MB each." }, 400, cors);
+    if (file.size > 5 * 1024 * 1024 || !["image/jpeg","image/png","image/webp","application/pdf"].includes(file.type)) {
+      return json({ error: "Attachments must be JPG, PNG, WebP, or PDF files under 5 MB each." }, 400, cors);
     }
     const key = `leads/${id}/${crypto.randomUUID()}`;
     await env.UPLOADS.put(key, file.stream(), { httpMetadata: { contentType: file.type } });
